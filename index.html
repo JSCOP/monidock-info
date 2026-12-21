@@ -3,16 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Windows용 시스템 모니터와 일정 도구 MoniDock의 Google Calendar 연동 안내입니다.">
-  <title>MoniDock — 앱 안내</title>
+  <meta name="description" content="Windows · Ubuntu용 초경량 시스템 모니터와 일정 도구 MoniDock 다운로드 및 안내입니다.">
+  <title>MoniDock — 다운로드 및 앱 안내</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header><a class="brand" href="./">MoniDock</a><nav aria-label="문서"><a href="./" aria-current="page">앱 안내</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용 안내</a></nav></header>
   <main>
     <h1>MoniDock</h1>
-    <p class="lead">Windows용 시스템 모니터와 일정 도구</p>
-    <p>MoniDock은 작업표시줄 위젯, 자원 패널, 다이나믹 아일랜드, 일정과 메모 기능을 제공합니다.</p>
+    <p class="lead">Windows · Ubuntu용 초경량 네이티브 시스템 모니터와 일정 도구</p>
+    <p>MoniDock은 작업표시줄·상단바 위젯, 자원 패널, 7페이지 다이나믹 아일랜드, 캡처·편집·OCR·녹화, AI 사용량 추적, 일정과 메모 기능을 제공합니다.</p>
+
+    <section class="download-box" aria-labelledby="download-heading">
+      <h2 id="download-heading">무료 다운로드 (v0.8.0)</h2>
+      <p class="dl-meta">완전 무료 · SHA-256 체크섬 제공 · <a href="https://github.com/JSCOP/monidock-info/releases/tag/v0.8.0">릴리스 노트</a> · <a href="https://github.com/JSCOP/monidock-info/releases/download/v0.8.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+      <div class="dl-grid">
+        <div class="dl-card">
+          <h3>Windows 10/11 (x64)</h3>
+          <p>관리자 권한 없이 사용자 폴더에 설치되는 Inno Setup 설치 파일</p>
+          <a class="btn btn-primary" href="https://github.com/JSCOP/monidock-info/releases/download/v0.8.0/monidock-setup-0.8.0.exe">Windows .exe 다운로드</a>
+        </div>
+        <div class="dl-card">
+          <h3>Ubuntu 24.04+ LTS (x64)</h3>
+          <p>Wayland · X11 지원 네이티브 Rust + GTK3/Cairo 패키지 (.deb / 포터블 .tar.gz)</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://github.com/JSCOP/monidock-info/releases/download/v0.8.0/monidock_0.8.0_amd64.deb">Ubuntu .deb 다운로드</a>
+            <a class="btn" href="https://github.com/JSCOP/monidock-info/releases/download/v0.8.0/monidock-0.8.0-linux-x86_64.tar.gz">포터블 .tar.gz</a>
+          </div>
+          <pre><code>sudo apt install ./monidock_0.8.0_amd64.deb</code></pre>
+        </div>
+      </div>
+      <p class="dl-note">Ubuntu Wayland에서 <code>Alt+S</code>·<code>Alt+Shift+S</code>·<code>Alt+T</code>·<code>Alt+Shift+P</code>·<code>Alt+Shift+R</code> 전역 단축키를 쓰려면 앱 실행 후 <strong>설정 → 단축키 · AI · 데이터 → GNOME 단축키 등록</strong>을 한 번 눌러 주세요.</p>
+    </section>
+
     <h2>Google Calendar 연결</h2>
     <p>양방향 동기화를 지원하는 새 버전은 PC의 일정 파일과 Google 계정의 기본 캘린더(‘내 일정’)를 연결합니다. PC에서 추가·수정·삭제한 일정은 Google에 반영하고, Google Calendar나 같은 계정을 사용하는 휴대폰에서 변경한 일정은 PC로 가져옵니다.</p>
     <p>동기화 범위는 오늘을 기준으로 최근 30일부터 앞으로 365일까지입니다. Google 일정 한 개를 PC의 일정 한 줄로 표시하며, 시간 있는 일정은 ‘14:00~15:00 회의’, 종일 일정은 제목으로 표시합니다.</p>
